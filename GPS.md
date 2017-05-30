@@ -1,0 +1,80 @@
+GPS ( GLOBAL POSITIONING SYSTEM):-
+
+ 	Ownership:-
+-space based radio navigation system owned by the United States Government. 
+-built by United States Department of Defence (DOD) and was originally operated with 24 satellites.
+- became fully operational in 1995.
+- fully accessible by anyone who has a GPS receiver.
+
+ 	OVERVIEW:-
+
+1.	Consists of 30+ GPS satellites in medium earth orbit (2000-35000 km).
+2.	Made up of two dozen satellites working in harmony known as a satellite constellation.
+ 
+ 	USES:-
+
+1.	Surveying
+2.	Telematics
+3.	Vehicle Tracking
+4.	Target tracking, search and rescue (military) and many more!
+
+ 	Structure of GPS:
+
+1.	Space Segment (SS):-
+1.1	Satellites fly in circular orbits with altitude of 20,000 km and a time period of 12 hours.
+1.2	Satellites are powered by solar cells
+1.3	Orbits are so designed such that, at least, six satellites are always within the line of sight from any location on the earth.
+2.	Control Segment (CS)
+3.	User Segment (US):-
+3.1	GPS receivers (more in the doc about receivers)
+
+ 	GPS Signals ( L1, L2,L3,L4,L5 frequencies)- 
+
+Radio signals emitted by the GPS satellites to enable GPS receivers to determine location and synchronize time.
+L1- civilian use signal, C/A code is transmitted on this frequency
+L2- Precision code is transmitted on this frequency as well as on L1
+L3- used by Defence Support system
+L4- for additional correction
+L5-civilian safety of life signal 
+ 	How GPS works:-
+
+1.	Trilateration
+-	GPS uses 3D Trilateration
+1.1	Distance measurements from 2 satellites limit our location to intersection of 2 spheres ,i.e. a circle
+1.2	A third sphere narrows our location to just 2 points.
+1.3	A fourth measurement determines which point is our true location.
+ 
+2.	Measuring distance
+3.	The perfect timing
+4.	Position of satellites
+5.	Error correction
+
+ 	Sources of error:-
+
+1.	Ionosphere and Troposphere
+2.	Signal Multipath
+3.	Receiver clock errors
+4.	Orbital errors
+5.	Satellite Geometry
+6.	No. of satellites visible
+
+ 	Increasing accuracy of GPS:-
+
+1.	Differential Correction :- 
+2.	Relative Kinematic Positioning (RKP):-
+3.	Dual Frequency Monitoring
+4.	Carrier- Phase Enhancement (CPGPS)
+
+ 	RESOURCES:-
+
+1.	Slides-
+1.1	https://www.slideshare.net/jawadali19252/gps-ppt-33758814
+1.2	https://www.slideshare.net/mostafahussien91/global-positioning-system-gpsmain-pdf
+
+2.	All about gps: http://electronics.howstuffworks.com/gadgets/travel/gps4.htm
+3.	Wikipedia Link:  https://en.wikipedia.org/wiki/Global_Positioning_System
+
+
+
+
+
