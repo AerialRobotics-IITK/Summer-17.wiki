@@ -13,9 +13,14 @@ There are generally two types of BLDC motors
 * Outrunner: This type of motor spins its outer shell around its windings, much like motors found in ordinary CD-ROM computer drives. The permanent magnets spin around the static rotor. Markup : ![picture alt](http://1.bp.blogspot.com/--Vn8YP2PY5U/VGMl4r_68MI/AAAAAAAADS8/5FS7N2d2Jw8/s1600/Double_coil_Excited.jpg "Outrunner")
 * Inrunner: The permanent magnets spin inside the static rotor.  ![picture alt](http://2bfly.com/assets/Inrunner-Anatomy-SM.png "Inrunner")
 
-##### Why use BLDC ?
+### Why use BLDC ?
 
 * It can operate at speeds above 10,000 rpm in both loaded and unloaded conditions.
 *  BLDC motors have the highest running torque per cubic inch of any DC motor.
 *  BLDC motors do not have brushes, meaning they are more reliable and have life expectancies   of over 10,000 hours. This results in fewer instances of replacement or repair and less overall down time.
 *  Inner rotor Brushless DC motors have low rotor inertia, allowing them to accelerate, decelerate, and reverse direction quickly.
+
+# Resources
+
+* https://www.youtube.com/watch?v=bCEiOnuODac&t
+* https://www.youtube.com/watch?v=ZAY5JInyHXY&t
