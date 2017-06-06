@@ -1,10 +1,10 @@
 ARDUINO:-
 
-	WHAT IS AN ARDUINO :-
+**WHAT IS AN ARDUINO** :-
 - An open-source platform (open source refers to any program whose source code is  made available for use or modification as users or other developers see fit) used for building electronics projects
 -Consists of:-
-1.  a physical programmable circuit board (often referred to as a microcontroller)
-2.  a piece of software, or IDE (Integrated Development Environment) that runs on     your computer, used to write and upload computer code to the physical board.
+1.  A physical programmable circuit board (often referred to as a microcontroller)
+2.  A piece of software, or IDE (Integrated Development Environment) that runs on your computer, used to write and upload computer code to the physical board.
 	WHY ARDUINO:-
 
 1.	Inexpensive
