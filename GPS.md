@@ -74,7 +74,24 @@ L5-civilian safety of life signal
 2.	All about gps: http://electronics.howstuffworks.com/gadgets/travel/gps4.htm
 3.	Wikipedia Link:  https://en.wikipedia.org/wiki/Global_Positioning_System
 
+     Methods to increase GPS accuracy
 
+Differential GPS (DGPS)
+The basic idea is to gauge GPS inaccuracy at a stationary receiver station with a known location. Since the DGPS hardware at the station already knows its own position, it can easily calculate its receiver's inaccuracy. The station then broadcasts a radio signal to all DGPS-equipped receivers in the area, providing signal correction information for that area. In general, access to this correction information makes DGPS receivers much more accurate than ordinary receivers.
+
+Real-Time Kinematic (RTK)
+is a technique used to reduce and remove common positioning errors. Rather than use code-based positioning, RTK GPS uses carrier-based ranging and provides real-time corrections with the help of a single reference station. This enhances the precision of position data received from satellite-based positioning systems, and results in the centimeter-level accuracy required for many applications.
+
+RTK GPS Segment
+RTK GPS consists of three segments: a base station, one or more rover users, and a communication channel. The base station monitors satellite signals and sends information to the rover user(s) through the communication channel, which allows the base to broadcast correction data in real-time. Satellite measurements are transmitted to receivers from a fixed reference station, the exact location of which is known. By combining their measurements with those of the reference station, these receivers are able to remove common errors such as ionosphere errors and satellite clock errors. Once these errors are removed, the phase measurements can be used to determine an exact position within 2-5 centimeters.
+RTK GPS provides highly accurate positioning information, and should ideally be used to establish several unknown points within the vicinity of the known base location, and when it is important that the coordinates be delivered in real-time. For best results, it is recommended that the distance between the rover receivers and the reference station be limited to between 20 and 30 kilometers, after which RTK GPS position accuracy begins to decrease.
+
+
+SBAS ( satellite-based augmentation system )
+a system that supports wide-area or regional augmentation through the use of additional satellite-broadcast messages. Such systems are commonly composed of multiple ground stations, located at accurately-surveyed points. The ground stations take measurements of one or more of the GNSS satellites, the satellite signals, or other environmental factors which may impact the signal received by the users. Using these measurements, information messages are created and sent to one or more satellites for broadcast to the end users.
+
+POST PROCESSING
+http://www.edc.uri.edu/nrs/classes/nrs524/documents/Class_5/Class_05_PFO_PostProcessing_20160223_Revised_handout.pdf
 
 
 
