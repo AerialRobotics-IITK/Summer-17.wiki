@@ -1,6 +1,6 @@
 Different APM modes-
 
-reference- http://ardupilot.org/copter/docs/acro-mode.html
+reference- http://ardupilot.org/copter/docs.html
 
 ACRO MODE-
 Acro mode (Rate mode) uses the RC sticks to control the angular velocity of the copter. Release the sticks and the vehicle will maintain its current attitude and will not return to level. Acro mode is useful for aerobatics such as flips or rolls, or FPV when smooth and fast control is desired.
