@@ -1,1 +1,1 @@
-Welcome to the docs wiki!
+Autonomous travelling from point A to point B and avoiding a obstacle in between. For obstacle avoidance ultrasonic sensors will be used which would be controlled using raspberry pi3 and the flight controller(PixHawk) will be connected to it.
