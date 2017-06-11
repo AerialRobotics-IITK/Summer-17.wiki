@@ -94,4 +94,18 @@ POST PROCESSING
 http://www.edc.uri.edu/nrs/classes/nrs524/documents/Class_5/Class_05_PFO_PostProcessing_20160223_Revised_handout.pdf
 
 
+DILUTION OF PRECISION-
+
+DOP (dilution of precision) is a term used to describe the strength of a satellite configuration on the accuracy of data collected with GPS receivers. When satellites are bunched together in the same area of the sky view, the satellite geometry is termed "weak." The DOP will therefore be high in cases where satellites are directly overhead (bad), and low when the satellites are spread apart in the sky (good).
+
+One interesting thing about DOP is that it does not depend on the anything that cannot be predicted in advance. It only depends on the positions of the GPS satellites relative to the GPS receiver's location.
+
+The DOP factor is used in a very simple equation: SD(position) = DOP * SD(inputs).
+This means that the standard deviation of the position is simply the standard deviation of the inputs multiplied times the DOP factor.
+For example, a DOP of 2 means that whatever the input errors were, the final error will twice as big.
+
+
+
+
+
 
