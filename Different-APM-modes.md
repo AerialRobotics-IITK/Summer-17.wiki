@@ -2,6 +2,17 @@ Different APM modes-
 
 reference- http://ardupilot.org/copter/docs/flight-modes.html
 
+
+STABILIZE MODE-
+Stabilize mode allows you to fly your vehicle manually, but self-levels the roll and pitch axis.
+Pilot’s roll and pitch input control the lean angle of the copter. When the pilot releases the roll and pitch sticks the vehicle automatically levels itself.
+Pilot’s yaw input controls the rate of change of the heading. When the pilot releases the yaw stick the vehicle will maintain it’s current heading.
+Pilot’s throttle input controls the average motor speed meaning that constant adjustment of the throttle is required to maintain altitude. If the pilot puts the throttle completely down the motors will go to their minimum rate.
+
+
+
+
+
 ACRO MODE-
 Acro mode (Rate mode) uses the RC sticks to control the angular velocity of the copter. Release the sticks and the vehicle will maintain its current attitude and will not return to level. Acro mode is useful for aerobatics such as flips or rolls, or FPV when smooth and fast control is desired.
 Stick inputs are interpreted in the “body frame” in Acro mode(as opposed to Sport mode in which they are “earth frame”).
