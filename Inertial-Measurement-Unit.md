@@ -31,7 +31,11 @@ IMU- Inertial Measurement Unit
 
 	Principle:
 -Measures proper acceleration.
--By measuring the change in capacitance by use of a movable mass connected by springs. When an acceleration is applied, the mass moves and the capacitance changes. The capacitance change is measured and processed and thus the acceleration is measured. 
+-By measuring the change in capacitance by use of a movable mass connected by springs. When an acceleration is applied, the mass moves and the capacitance changes. The capacitance change is measured and processed and thus the acceleration is measured.
+
+The problem with accelerometer is that they are not very accurate; they cannot distinguish between earth’s gravitational acceleration and aircraft’s acceleration. also gets easily affected by vibrations. 
+
+Using accelerometer we can estimate data for only roll and pitch; not yaw.
 
  	Gyroscope:
 Today, we use MEMS (microelectromechanical systems) gyroscopes.
@@ -43,7 +47,11 @@ Measures angular velocity using Coriolis Effect. If a mass is moving in a partic
  	Magnetometer:
 -Measures the magnetic field.
 	Principle: 
-Hall’s Effect (90% cases) and Magneto-Resistive Effect (10% cases)
+Hall’s Effect (90% cases) and Magneto-Resistive Effect (10% cases).
+
+But it can easily get affected from the magnetic sources, and thus, should be installed as far as possible from motors, cables, metal parts etc.
+
+
 
 	Connecting IMU to Arduino:
 The IMU sensor communicated with the Arduino using I2c (i-square c, used for connecting components on the same circuit board) bus protocol.
