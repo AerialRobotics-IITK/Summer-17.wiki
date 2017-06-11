@@ -12,3 +12,11 @@ Reason for this is that in a “perfectly radio wave world” the radio waves ar
 Frequency of communication between transmitter and receiver is 2.4 GHz mostly.
 Both must work in the same frequency. Now that means that one receiver can get connected to several transmitters around it of that frequency; which may result in crash.
 To avoid this , we bind the receiver and the transmitter.
+
+HOW THE RECEIVER SENDS DATA-
+
+references- https://ryanboland.com/blog/reading-rc-receiver-values/
+
+The receiver transmits data through Pulse Position Modulation (PPM). Roughly every 20ms, the signal pins become high (5v) for between 1ms (1000μs) and 2ms (2000μs). The duration of this pulse indicates the position of the channel's stick.When the stick is centered, this pulse will be 1500μs in length. When it is at maximum, the pulse will be 2000μs, and when it is a minimum the pulse will be 1000μs. Note that these values can vary slightly depending on the manufacturer of your RC receiver, and how it is configured.
+
+
