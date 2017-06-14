@@ -17,3 +17,4 @@ Processor:
 168 Mhz/256 KB RAM/2 MB Flash
 32-bit failsafe co-processor
 
+Reference link- http://ardupilot.org/copter/docs/common-pixhawk-overview.html 
