@@ -1,5 +1,7 @@
 Pixhawk is an independent, open hardware project aiming at providing high-end autopilot hardware suitable for robotic platforms.
 
+DIFFERENT PORTS OF PIXHAWK- 
+
 ![](http://ardupilot.org/copter/_images/PixhawkLabled.jpg)
 
 Pixhawk has 2 IMUs- 
