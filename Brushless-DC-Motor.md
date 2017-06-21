@@ -22,10 +22,10 @@ There are generally two types of BLDC motors
 
 # Resources
 
-#Simple DC Motor
+# Simple DC Motor
 * https://www.youtube.com/watch?v=LAtPHANEfQo
 
-##BLDC
+## BLDC
 
 * https://www.youtube.com/watch?v=bCEiOnuODac&t
 * https://www.youtube.com/watch?v=ZAY5JInyHXY&t
