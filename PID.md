@@ -34,3 +34,9 @@ https://innovativecontrols.com/blog/basics-tuning-pid-loops
 
 NOTE - A PID controller with a high gain tends to generate particularly aggressive corrective efforts.
 
+Applying PID using python codes:
+
+References-
+1. https://github.com/ivmech/ivPID/blob/master/PID.py
+2. http://examples.oreilly.com/9780596809577/CH09/PID.py
+
