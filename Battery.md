@@ -1,1 +1,1 @@
-![](https://en.wikipedia.org/wiki/Lithium_polymer_battery)
+![](https://www.genstattu.com/media/wysiwyg/banner/5200_mAh_banner.jpg)
